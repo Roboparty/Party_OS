@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="assets/robo-party-lab.png" alt="ROBO PARTY LAB" width="320">
+  <img src="assets/robo-party-lab.png" alt="ROBOPARTY LAB" width="320">
 </p>
 
 <h1 align="center">Party OS</h1>
 
 <p align="center">
-  <strong>The ROBO PARTY LAB system stack for humanoid robots:<br>from motion control to interaction, whole-body manipulation and agentic humanoids.</strong>
+  <strong>The ROBOPARTY LAB system stack for humanoid robots:<br>from motion control to interaction, whole-body manipulation and agentic humanoids.</strong>
 </p>
 
 <p align="center">
