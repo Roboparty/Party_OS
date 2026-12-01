@@ -41,7 +41,7 @@ ROADMAP = {
         "hardware_caption": "Hardware",
         "hardware": ["Joint Module", "Robot", "SDK"],
         "mc": ("Motion Control Infra", [
-            ("Data", ["generate · data generation", "hhtools · retargeting", "Ego Humanoid · robot-free capture"]),
+            ("Data", ["**RoboHome** · data generation", "hhtools · retargeting", "Ego Humanoid · robot-free capture"]),
             ("BFM Control Algorithms", ["Supervised · MimicLite · **PartyMimic**", "Unsupervised · UFO"]),
             ("Deployment", ["sim2real & real2sim"]),
         ]),
@@ -70,7 +70,7 @@ ROADMAP = {
         "hardware_caption": "硬件",
         "hardware": ["关节模组", "整机", "SDK"],
         "mc": ("运控 Infra", [
-            ("数据", ["数据生成（generate）", "重定向（hhtools）", "无本体数采（Ego Humanoid）"]),
+            ("数据", ["数据生成（**RoboHome**）", "重定向（hhtools）", "无本体数采（Ego Humanoid）"]),
             ("BFM 控制算法", ["监督学习：MimicLite · **PartyMimic**", "无监督学习：UFO"]),
             ("部署", ["sim2real & real2sim"]),
         ]),

@@ -63,12 +63,13 @@ Party OS 把数据采集与生成、动作重定向、监督学习与无监督�
       <td><a href="https://roboparty.feishu.cn/wiki/GvUxwKVeNiGa7kku6vEcvqfKn87">《人形机器人运动控制 Know-how》</a></td>
     </tr>
     <tr>
-      <td rowspan="6" align="center">🏃<br><strong>运控 Infra</strong></td>
-      <td>🏭 数据生成<br><code>generate</code></td>
-      <td>动作数据生成</td>
-      <td>🚧 即将开源</td>
+      <td align="center">🧰<br><strong>Infra</strong></td>
+      <td>🏭 数据生成<br><code>RoboHome</code> <img src="https://img.shields.io/badge/NEW-C2410C?style=flat-square" alt="NEW"></td>
+      <td>面向长程操作的仿真场景生成：基于真实户型和 12 万+ 原尺寸 3D 资产的 2 万+ 可交互全屋场景，6 万+ 条覆盖 RP1、G1、Luna 的长程轨迹，一键导入 Isaac Sim</td>
+      <td><a href="https://github.com/Roboparty/RoboHome">Roboparty/RoboHome</a><br><img src="https://img.shields.io/github/stars/Roboparty/RoboHome?style=social" alt="GitHub stars"></td>
     </tr>
     <tr>
+      <td rowspan="5" align="center">🏃<br><strong>运控 Infra</strong></td>
       <td>🔁 重定向<br><code>hhtools</code></td>
       <td>人体 / 机器人动作到任意人形的快速重定向</td>
       <td><a href="https://github.com/Roboparty/human-humanoid-tools">Roboparty/human-humanoid-tools</a><br><img src="https://img.shields.io/github/stars/Roboparty/human-humanoid-tools?style=social" alt="GitHub stars"></td>

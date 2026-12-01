@@ -39,6 +39,7 @@ PROJECTS = [
     ("P-BFM", ["Roboparty/P-BFM"], "#15803D"),
     ("INTACT-JEPA", ["zju3dv/INTACT-JEPA", "Roboparty/INTACT-JEPA"], "#CA8A04"),
     ("SADL", ["zju3dv/SADL", "Roboparty/SADL"], "#475569"),
+    ("RoboHome", ["Roboparty/RoboHome"], "#84CC16"),
 ]
 BADGES = {"intact-jepa": ["zju3dv/INTACT-JEPA", "Roboparty/INTACT-JEPA"],
           "sadl": ["zju3dv/SADL", "Roboparty/SADL"],

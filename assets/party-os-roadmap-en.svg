@@ -21,7 +21,7 @@
 <rect x="160.0" y="592" width="300" height="111" rx="10" fill="#fff" stroke="#0A3C95" stroke-opacity="0.35" stroke-width="1.2" filter="url(#shadow)"/>
 <rect x="160.0" y="602" width="4" height="91" rx="2" fill="#0A3C95"/>
 <text x="178.0" y="622" font-size="16" font-weight="700" fill="#1F2937">Data</text>
-<text x="178.0" y="643" font-size="14.5" fill="#6B7280">generate · data generation</text>
+<text x="178.0" y="643" font-size="14.5" fill="#6B7280"><tspan font-weight="700" fill="#0A3C95">RoboHome</tspan> · data generation</text>
 <text x="178.0" y="664" font-size="14.5" fill="#6B7280">hhtools · retargeting</text>
 <text x="178.0" y="685" font-size="14.5" fill="#6B7280">Ego Humanoid · robot-free capture</text>
 <rect x="160.0" y="715" width="300" height="90" rx="10" fill="#fff" stroke="#0A3C95" stroke-opacity="0.35" stroke-width="1.2" filter="url(#shadow)"/>

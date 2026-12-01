@@ -63,12 +63,13 @@ From low-level capabilities to high-level interaction, following the roadmap:
       <td><a href="https://roboparty.feishu.cn/wiki/GvUxwKVeNiGa7kku6vEcvqfKn87">Humanoid Motion Control Know-how</a> (Chinese)</td>
     </tr>
     <tr>
-      <td rowspan="6" align="center">🏃<br><strong>Motion Control Infra</strong></td>
-      <td>🏭 Data generation<br><code>generate</code></td>
-      <td>Motion data generation</td>
-      <td>🚧 Coming soon</td>
+      <td align="center">🧰<br><strong>Infra</strong></td>
+      <td>🏭 Data generation<br><code>RoboHome</code> <img src="https://img.shields.io/badge/NEW-C2410C?style=flat-square" alt="NEW"></td>
+      <td>Simulation scene generation for long-horizon manipulation: 20K+ interactive whole-home scenes built from real floor plans and 120K+ real-scale assets, plus 60K+ trajectories for RP1, G1 and Luna; one-click import into Isaac Sim</td>
+      <td><a href="https://github.com/Roboparty/RoboHome">Roboparty/RoboHome</a><br><img src="https://img.shields.io/github/stars/Roboparty/RoboHome?style=social" alt="GitHub stars"></td>
     </tr>
     <tr>
+      <td rowspan="5" align="center">🏃<br><strong>Motion Control Infra</strong></td>
       <td>🔁 Retargeting<br><code>hhtools</code></td>
       <td>Fast retargeting of human or robot motion to any humanoid</td>
       <td><a href="https://github.com/Roboparty/human-humanoid-tools">Roboparty/human-humanoid-tools</a><br><img src="https://img.shields.io/github/stars/Roboparty/human-humanoid-tools?style=social" alt="GitHub stars"></td>
