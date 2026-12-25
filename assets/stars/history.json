@@ -9,6 +9,7 @@
   "Roboparty/Party_OS": "2026-07-12",
   "Roboparty/PredActor": "2026-10-08",
   "Roboparty/RoboHome": "2026-11-30",
+  "Roboparty/RoboRAS": "2026-12-08",
   "Roboparty/SADL": "2026-11-22",
   "Roboparty/UFO": "2026-07-13",
   "Roboparty/human-humanoid-tools": "2026-06-05",
@@ -642,6 +643,23 @@
    "Roboparty/human-humanoid-tools": 311,
    "zju3dv/INTACT-JEPA": 1534,
    "zju3dv/SADL": 458
+  },
+  "2026-12-25": {
+   "MasterYip/PredActor": 127,
+   "Roboparty/I-BFM-Code": 91,
+   "Roboparty/INTACT-JEPA": 19,
+   "Roboparty/MimicLite": 267,
+   "Roboparty/P-BFM": 147,
+   "Roboparty/PartyMimic": 332,
+   "Roboparty/Party_OS": 258,
+   "Roboparty/PredActor": 6,
+   "Roboparty/RoboHome": 220,
+   "Roboparty/RoboRAS": 40,
+   "Roboparty/SADL": 0,
+   "Roboparty/UFO": 364,
+   "Roboparty/human-humanoid-tools": 311,
+   "zju3dv/INTACT-JEPA": 1599,
+   "zju3dv/SADL": 473
   }
  }
 }

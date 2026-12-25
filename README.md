@@ -63,10 +63,15 @@ From low-level capabilities to high-level interaction, following the roadmap:
       <td><a href="https://roboparty.feishu.cn/wiki/GvUxwKVeNiGa7kku6vEcvqfKn87">Humanoid Motion Control Know-how</a> (Chinese)</td>
     </tr>
     <tr>
-      <td align="center">🧰<br><strong>Infra</strong></td>
+      <td rowspan="2" align="center">🧰<br><strong>Infra</strong></td>
       <td>🏭 Data generation<br><code>RoboHome</code> <img src="https://img.shields.io/badge/NEW-C2410C?style=flat-square" alt="NEW"></td>
       <td>Simulation scene generation for long-horizon manipulation: 20K+ interactive whole-home scenes built from real floor plans and 120K+ real-scale assets, plus 60K+ trajectories for RP1, G1 and Luna; one-click import into Isaac Sim</td>
       <td><a href="https://github.com/Roboparty/RoboHome">Roboparty/RoboHome</a><br><img src="https://img.shields.io/github/stars/Roboparty/RoboHome?style=social" alt="GitHub stars"></td>
+    </tr>
+    <tr>
+      <td>🎯 Real2Sim2Real<br><code>RoboRAS</code> <img src="https://img.shields.io/badge/NEW-C2410C?style=flat-square" alt="NEW"></td>
+      <td>Jointly calibrates robot kinematics, cameras and controllers on Piper, RPW1 and RP1. Uses calibration uncertainty to set domain randomization for zero-shot sim-to-real transfer. <a href="https://roboparty.github.io/RoboRAS/">Project</a> · <a href="https://arxiv.org/abs/2612.12589">Paper</a></td>
+      <td><a href="https://github.com/Roboparty/RoboRAS">Roboparty/RoboRAS</a><br><img src="https://img.shields.io/github/stars/Roboparty/RoboRAS?style=social" alt="GitHub stars"></td>
     </tr>
     <tr>
       <td rowspan="5" align="center">🏃<br><strong>Motion Control Infra</strong></td>

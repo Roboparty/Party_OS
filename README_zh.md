@@ -63,10 +63,15 @@ Party OS 把数据采集与生成、动作重定向、监督学习与无监督�
       <td><a href="https://roboparty.feishu.cn/wiki/GvUxwKVeNiGa7kku6vEcvqfKn87">《人形机器人运动控制 Know-how》</a></td>
     </tr>
     <tr>
-      <td align="center">🧰<br><strong>Infra</strong></td>
+      <td rowspan="2" align="center">🧰<br><strong>Infra</strong></td>
       <td>🏭 数据生成<br><code>RoboHome</code> <img src="https://img.shields.io/badge/NEW-C2410C?style=flat-square" alt="NEW"></td>
       <td>面向长程操作的仿真场景生成：基于真实户型和 12 万+ 原尺寸 3D 资产的 2 万+ 可交互全屋场景，6 万+ 条覆盖 RP1、G1、Luna 的长程轨迹，一键导入 Isaac Sim</td>
       <td><a href="https://github.com/Roboparty/RoboHome">Roboparty/RoboHome</a><br><img src="https://img.shields.io/github/stars/Roboparty/RoboHome?style=social" alt="GitHub stars"></td>
+    </tr>
+    <tr>
+      <td>🎯 Real2Sim2Real<br><code>RoboRAS</code> <img src="https://img.shields.io/badge/NEW-C2410C?style=flat-square" alt="NEW"></td>
+      <td>联合标定 Piper、RPW1 和 RP1 的运动学、相机与控制器参数，根据标定不确定性确定域随机化分布，实现从仿真到真机的零样本迁移。<a href="https://roboparty.github.io/RoboRAS/">项目主页</a> · <a href="https://arxiv.org/abs/2612.12589">论文</a></td>
+      <td><a href="https://github.com/Roboparty/RoboRAS">Roboparty/RoboRAS</a><br><img src="https://img.shields.io/github/stars/Roboparty/RoboRAS?style=social" alt="GitHub stars"></td>
     </tr>
     <tr>
       <td rowspan="5" align="center">🏃<br><strong>运控 Infra</strong></td>

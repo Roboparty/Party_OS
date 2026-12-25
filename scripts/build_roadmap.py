@@ -52,7 +52,7 @@ ROADMAP = {
         ]),
         "wbm": ("Whole-Body Manipulation Infra", [
             ("VLA / WAM", []),
-            ("Real2Sim2Real", []),
+            ("Real2Sim2Real · **RoboRAS**", ["Calibration & domain randomization"]),
             ("Onboard Inference Infra", []),
         ]),
         "ah": ("Agentic Humanoid", [
@@ -81,7 +81,7 @@ ROADMAP = {
         ]),
         "wbm": ("全身操作 Infra", [
             ("VLA / WAM", []),
-            ("Real2Sim2Real", []),
+            ("Real2Sim2Real · **RoboRAS**", ["联合标定与域随机化"]),
             ("端侧推理 Infra", []),
         ]),
         "ah": ("Agentic Humanoid", [
